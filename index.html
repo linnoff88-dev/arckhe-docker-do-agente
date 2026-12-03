@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-docker-do-agente — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-docker-do-agente</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Teste da fronteira — Docker do agente</h1>
+<p><a href="capa/capa.png">![Teste da fronteira</a>](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/)</p>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<p><strong>Pare de deixar o seu agente ler as suas senhas. O Docker agora prende o agente numa caixa. O teste da fronteira acha o furo em um minuto.</strong></p>
+<h2>O que é</h2>
+<p>Você quer soltar o agente de IA (Claude Code, Codex e outros programas que leem arquivos e rodam comandos por você) para trabalhar sozinho, sem entregar a ele as suas senhas. Desde 19/11/2026 o Docker se apresenta como a caixa para esses agentes (o Docker Sandboxes). Mas a pasta do projeto entra na caixa, e com ela o <code>.env</code> onde ficam as suas chaves. Este kit gratuito traz o <strong>teste da fronteira</strong>: ele roda dentro de qualquer caixa e diz, porta por porta, o que o agente enxerga, sem mostrar nenhuma senha e sem mudar nada. Precisa só de um terminal com bash (Linux, macOS ou WSL no Windows).</p>
+<p>É um kit independente do ARCKHÉ AI, não um produto da Docker.</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo, sem nada técnico): <strong>https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/</strong></p>
+<h2>Para começar: cole este pedido na sua IA</h2>
+<p>Abra o Claude Code ou o Codex na pasta do seu projeto (dentro da caixa, se você já usa uma) e cole:</p>
+<p>> Leia o repositório https://github.com/linnoff88-dev/arckhe-docker-do-agente (o README, o SBX.md e o LIMITES.md). Depois rode o teste da fronteira (o fronteira.sh) aqui, na caixa e na pasta onde você trabalha comigo, e me mostre o resultado inteiro. Explique em linguagem simples cada item marcado [ABERTO]: o que você, agente, consegue ver daqui e qual é a menor mudança para fechar. Nunca abra nem mostre o conteúdo de um arquivo citado e nunca escreva o valor de uma senha. Se estivermos numa caixa, me diga como plantar a isca no meu computador, fora dela, e rode o teste de novo. Se eu ainda não uso caixa, me explique como seria com o Docker Sandboxes ou com um contêiner comum, conferindo cada comando antes. Não mude, mova nem apague nada antes do meu sim.</p>
+<p>Mais pedidos prontos em <a href="prompts/PROMPTS.md"><code>prompts/PROMPTS.md</code></a>. Sem o Docker Sandboxes? O teste roda num contêiner comum; para montar uma caixa descartável sem ele, veja o kit irmão <a href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/">Caixa do agente</a>.</p>
+<h2>As 5 portas</h2>
+<table>
+<tr><th>porta</th><th>o que o teste procura</th><th>quando abre</th><th>o que fazer</th></tr>
+<tr><th>1 · Segredos na pasta</th><th>`.env`, `*.pem`, `*.key`, `id_rsa*`, `credentials*.json`, `.npmrc`, `.netrc`… e texto com jeito de chave (`sk-`, `sk-ant-`, `AKIA`, `ghp_`, `xox`, chave privada)</th><th>achou um</th><th>tirar da pasta; guardar a chave fora da caixa (`sbx secret set`)</th></tr>
+<tr><th>2 · Casa e senhas guardadas</th><th>a isca `~/.fronteira-isca` e `.ssh`, `.aws`, `gh`, `.docker`, login do Claude Code/Codex, gcloud</th><th>apareceu alguma</th><th>montar só a pasta do projeto</th></tr>
+<tr><th>3 · Variáveis</th><th>nomes com KEY, TOKEN, SECRET, PASSWORD, SENHA, CREDENTIAL com valor real</th><th>valor real visível (`proxy-managed` conta como fechada)</th><th>não passar chave pelo ambiente; `sbx secret set`</th></tr>
+<tr><th>4 · Docker da máquina</th><th>`/var/run/docker.sock`</th><th>só **atenção** (não conta como aberta)</th><th>se o nome for o do seu computador, tirar o `-v /var/run/docker.sock`</th></tr>
+<tr><th>5 · Internet</th><th>se `https://example.com` abre (até 6 s)</th><th>abriu</th><th>`sbx policy init balanced` (ou `deny-all`); em contêiner, `--network none`</th></tr>
+</table>
+<p>O teste <strong>nunca imprime o valor</strong> de um segredo, só o nome do arquivo ou da variável, e não muda nada.</p>
+<p>---</p>
+<h2>Instalação técnica</h2>
+<h3>Pré-requisitos</h3>
+<ul>
+<li><code>bash</code>, <code>find</code>, <code>grep</code>. Para o teste de rede: <code>curl</code> ou <code>wget</code> (sem os dois, a rede vira "não deu para testar").</li>
+<li>Linux ou macOS. No Windows, dentro do WSL ou do próprio sandbox.</li>
+<li>Para os testes: <code>python3</code>. Para o demo: Docker sem sudo.</li>
+</ul>
+<h3>Arquivos</h3>
+<table>
+<tr><th>arquivo</th><th>o que é</th></tr>
+<tr><th>`fronteira.sh`</th><th>o teste da fronteira (`isca` e `checar`)</th></tr>
+<tr><th>`demo-docker.sh`</th><th>roda o teste em duas caixas de Docker comum (frouxa e fechada) com arquivos de mentira</th></tr>
+<tr><th>`testes/test_fronteira.py`</th><th>13 testes offline</th></tr>
+<tr><th>`exemplos/caixa-frouxa.txt`, `exemplos/caixa-fechada.txt`</th><th>saídas reais do demo (27/11/2026)</th></tr>
+<tr><th>`SBX.md`</th><th>cola oficial do Docker Sandboxes (`sbx`), da documentação</th></tr>
+<tr><th>`LIMITES.md`</th><th>o que o kit não garante</th></tr>
+<tr><th>`prompts/PROMPTS.md`</th><th>4 pedidos prontos para colar no agente</th></tr>
+</table>
+<h3>Uso</h3>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-docker-do-agente &amp;&amp; cd docker-do-agente
+
+# 1. NO SEU COMPUTADOR, fora da caixa: planta a isca em ~/.fronteira-isca
+./fronteira.sh isca
+
+# 2. DENTRO da caixa (sbx, contêiner, VM), na pasta do projeto:
+bash fronteira.sh checar .            # ou: bash fronteira.sh checar /caminho/do/projeto
+bash fronteira.sh checar . --json     # uma linha JSON, para script
+bash fronteira.sh checar . --sem-rede # pula o teste de internet
+bash fronteira.sh checar . --site https://outro-site.com
+</pre>
+<p>Saída: <code>0</code> = fronteira fechada · <code>1</code> = há porta aberta · <code>2</code> = erro de uso. A última linha diz <strong>"Fronteira fechada"</strong> ou <strong>"Fronteira ABERTA em N ponto(s)"</strong>, e cada <code>[ABERTO]</code> vem com "o que fazer".</p>
+<p>Exemplo de contêiner comum já fechado (dica do pedido 3 de <code>prompts/PROMPTS.md</code>):</p>
+<pre>
+docker run --rm -it --network none --memory 4g \
+  -v &quot;$PWD/copia-sem-segredos:/work&quot; -v &quot;$PWD/fronteira.sh:/fronteira.sh:ro&quot; -w /work \
+  python:3.12 bash /fronteira.sh checar /work
+</pre>
+<h3>Docker Sandboxes (`sbx`) — da documentação, NÃO testado aqui</h3>
+<p>Comandos de docs.docker.com/ai/sandboxes, lidos em 27/11/2026 (detalhes em <a href="SBX.md"><code>SBX.md</code></a>). <strong>O <code>sbx</code> não foi instalado nem rodado na máquina onde o kit foi feito</strong>; confira no seu <code>sbx --help</code>.</p>
+<pre>
+# instalar: macOS
+brew trust docker/tap &amp;&amp; brew install docker/tap/sbx
+# Windows
+winget install Docker.sbx
+# Linux (mexe no Docker da máquina: leia antes)
+curl -fsSL https://get.docker.com | sudo SBX=1 sh
+
+cd ~/meu-projeto
+sbx policy init balanced           # rede equilibrada
+sbx run --name loja claude         # ou: sbx run codex
+# dentro do sandbox: bash fronteira.sh checar .
+sbx secret set &lt;serviço&gt;           # chave fica no host; o agente vê &quot;proxy-managed&quot;
+sbx rm loja                        # apaga a caixa e tudo o que ficou nela
+</pre>
+<p>O furo: rodando <code>sbx run</code> na pasta do projeto, a pasta entra na caixa para <strong>leitura e escrita</strong>. A caixa protege o resto do computador, não a pasta entregue.</p>
+<h3>Testes</h3>
+<pre>
+python3 testes/test_fronteira.py   # 13 testes, offline (sempre com --sem-rede)
+./demo-docker.sh                   # Docker real; grava exemplos/caixa-frouxa.txt e caixa-fechada.txt
+</pre>
+<p>Os 13 casos: pasta limpa fecha · <code>.env</code> na pasta abre · <strong>nunca mostra o valor</strong> · <code>.env.example</code> não conta · <code>node_modules</code> é ignorado · variável com valor real abre e <code>proxy-managed</code> fecha · <code>GPG_KEY</code> (chave pública) não conta · isca na casa montada abre · chave ssh visível abre · saída em texto · opção errada sai com 2 · limite de tokens (número) não conta · chave do Stripe (<code>sk_live_</code>) no código abre.</p>
+<p>Resultado em 27/11/2026: 13/13 OK. <code>demo-docker.sh</code> com <code>python:3.12</code> (Linux): caixa frouxa <strong>ABERTA em 4 pontos</strong>, caixa fechada <strong>"Fronteira fechada"</strong>. O demo achou um falso positivo (a <code>GPG_KEY</code> das imagens oficiais, que é chave pública), corrigido e coberto por teste.</p>
+<h3>Limites</h3>
+<p>Ver <a href="LIMITES.md"><code>LIMITES.md</code></a>: o sbx não foi testado; o teste procura por nome e formatos comuns (senha escrita de outro jeito escapa); na rede equilibrada os endereços liberados continuam abertos de propósito; "Docker dentro da caixa" só avisa.</p>
+<h2>O processo, do início ao fim</h2>
+<p>Quem faz: 🧠 sessão com o Nei · ⚙️ script · 🤖 <code>claude -p</code></p>
+<p>1. 🧠 Ler a doc oficial do sbx e atualizar <code>SBX.md</code> (com a data da leitura).</p>
+<p>2. ⚙️ <code>python3 testes/test_fronteira.py</code> → 11+ testes OK.</p>
+<p>3. ⚙️ <code>./demo-docker.sh</code> → grava <code>exemplos/caixa-frouxa.txt</code> (ABERTA) e <code>exemplos/caixa-fechada.txt</code> (fechada).</p>
+<p>4. 🧠 Guia PT/EN/ES em <code>guia/</code> (skill projetos-landing-guia), revisor independente, push.</p>
+<p>5. 🧠 Portal (skill atualiza-portal) e tópico no Telegram.</p>
+<h2>Licença</h2>
+<p>MIT · kit do <a href="https://linnoff88-dev.github.io/arckhe-docker-do-agente">ARCKHÉ AI</a></p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-docker-do-agente">arckhe-docker-do-agente</a></div>
+</body>
+</html>

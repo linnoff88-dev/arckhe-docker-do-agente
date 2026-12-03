@@ -6,36 +6,37 @@
 -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The boundary test — what your AI agent can see from inside the box</title>
-<meta name="description" content="Free kit from INEMA. Docker now locks the AI agent in a box, but your project folder goes in with it, keys included. The boundary test tells you, item by item, what the agent can see, without showing any password.">
+<meta name="description" content="Free kit from ARCKHÉ AI. Docker now locks the AI agent in a box, but your project folder goes in with it, keys included. The boundary test tells you, item by item, what the agent can see, without showing any password.">
 <meta property="og:title" content="The boundary test — stop letting your agent read your passwords">
-<meta property="og:description" content="Docker now locks up the agent. The boundary test finds the hole in one minute. Free kit at inema.club, right on the web.">
-<meta property="og:image" content="https://inematds.github.io/docker-do-agente/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/docker-do-agente/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/docker-do-agente/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/docker-do-agente/guia/es/">
+<meta property="og:description" content="Docker now locks up the agent. The boundary test finds the hole in one minute. Free kit at https://linnoff88-dev.github.io/arckhe-docker-do-agente, right on the web.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/assets/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -45,7 +46,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -57,7 +58,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -66,11 +67,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -163,7 +164,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -200,7 +201,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nomefX{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -282,12 +283,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -381,9 +382,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-docker-do-agente" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-docker-do-agente" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Sections">
     <a href="#jeitos">5 doors</a><a href="#importantes">Questions</a><a href="#comecar">Hands-on</a><a href="#video">Video</a><a href="#prova">Measured</a>
@@ -402,7 +403,7 @@
     </h1>
     <p class="lead">The box protects the rest of your computer, but your project folder goes in with it, including the file where your keys live. The boundary test runs inside the box and tells you, door by door, what the agent can see. It shows no password and changes nothing.</p>
   </div>
-  <figure class="f2"><img src="../assets/banner-en.jpg" alt="The boundary test: what your agent can see from inside the box" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../assets/../capa/capa.png" alt="The boundary test: what your agent can see from inside the box" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copy the prompt and start
@@ -432,7 +433,7 @@
     <li><b>the machine's Docker</b>: whether the agent can give orders to the Docker on your computer;</li>
     <li><b>the internet</b>: whether the box opens any website.</li>
   </ul>
-  <p class="mut">The test only reads and reports: it shows the file name, never the content. It is an independent kit from INEMA, not a Docker product.</p>
+  <p class="mut">The test only reads and reports: it shows the file name, never the content. It is an independent kit from ARCKHÉ AI, not a Docker product.</p>
 </div></div></section>
 
 <!-- ========== PARA QUEM ========== -->
@@ -457,7 +458,7 @@
 
 <!-- ========== COMO FUNCIONA: 4 passos ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="The five doors of the boundary test: secrets in the folder, the bait in your home, passwords in the environment, the machine's Docker and the internet" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="../assets/../capa/capa.png" alt="The five doors of the boundary test: secrets in the folder, the bait in your home, passwords in the environment, the machine's Docker and the internet" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">How it works</p>
   <h2>How the test works, in 4 steps</h2>
@@ -733,14 +734,14 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the prompt</span></button>
     </div>
-<pre id="pedidoTxt">Read the repository https://github.com/inematds/docker-do-agente (the README, SBX.md and LIMITES.md). Then run the boundary test (fronteira.sh) here, in the box and in the folder where you work with me, and show me the whole result. Explain in plain language each item marked [ABERTO] (open): what you, the agent, can see from here and what is the smallest change to close it. Never open or show the content of any file mentioned and never write out the value of a password. If we are in a box, tell me how to plant the bait on my computer, outside it, and run the test again. If I don't use a box yet, explain how it would work with Docker Sandboxes or with a regular container, checking each command first. Don't change, move or delete anything before my yes.</pre>
+<pre id="pedidoTxt">Read the repository https://github.com/linnoff88-dev/arckhe-docker-do-agente (the README, SBX.md and LIMITES.md). Then run the boundary test (fronteira.sh) here, in the box and in the folder where you work with me, and show me the whole result. Explain in plain language each item marked [ABERTO] (open): what you, the agent, can see from here and what is the smallest change to close it. Never open or show the content of any file mentioned and never write out the value of a password. If we are in a box, tell me how to plant the bait on my computer, outside it, and run the test again. If I don't use a box yet, explain how it would work with Docker Sandboxes or with a regular container, checking each command first. Don't change, move or delete anything before my yes.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>Just want to understand, without installing?</h3><p class="mut">The five animated doors above are the whole explanation. The two real results are in <a href="#prova">Measured</a>.</p></div>
-    <div class="bloco"><h3>Where to download?</h3><p class="mut">There's no installer: it's a small program that only needs the terminal. <a href="https://github.com/inematds/docker-do-agente/archive/refs/heads/main.zip">Download the kit ZIP</a> or see the <a href="https://github.com/inematds/docker-do-agente" target="_blank" rel="noopener">repository</a>.</p></div>
-    <div class="bloco"><h3>Don't have Docker Sandboxes?</h3><p class="mut">The test runs in a regular container. To set up a disposable box without it, see the sister kit <a href="https://inematds.github.io/caixa-do-agente/guia/" target="_blank" rel="noopener">Caixa do agente</a>.</p></div>
-    <div class="bloco"><h3>Are you technical?</h3><p class="mut">Commands, the Docker Sandboxes cheat sheet, the tests and what each door looks for are in the <a href="https://github.com/inematds/docker-do-agente/blob/main/README.en.md" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Where to download?</h3><p class="mut">There's no installer: it's a small program that only needs the terminal. <a href="https://github.com/linnoff88-dev/arckhe-docker-do-agente/archive/refs/heads/main.zip">Download the kit ZIP</a> or see the <a href="https://github.com/linnoff88-dev/arckhe-docker-do-agente" target="_blank" rel="noopener">repository</a>.</p></div>
+    <div class="bloco"><h3>Don't have Docker Sandboxes?</h3><p class="mut">The test runs in a regular container. To set up a disposable box without it, see the sister kit <a href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/" target="_blank" rel="noopener">Caixa do agente</a>.</p></div>
+    <div class="bloco"><h3>Are you technical?</h3><p class="mut">Commands, the Docker Sandboxes cheat sheet, the tests and what each door looks for are in the <a href="https://github.com/linnoff88-dev/arckhe-docker-do-agente/blob/main/README.en.md" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -788,7 +789,7 @@
       <p class="veredito">Boundary closed: you can let the agent loose in this box.</p>
     </div>
   </div>
-  <p class="nao-medido"><b>Not measured:</b> the test has not yet run inside Docker Sandboxes. Its commands in the kit come from Docker's official documentation, read on Nov 27, 2026, and were not executed here. The full text of both outputs is in the <a href="https://github.com/inematds/docker-do-agente/tree/main/exemplos" target="_blank" rel="noopener">repository</a>.</p>
+  <p class="nao-medido"><b>Not measured:</b> the test has not yet run inside Docker Sandboxes. Its commands in the kit come from Docker's official documentation, read on Nov 27, 2026, and were not executed here. The full text of both outputs is in the <a href="https://github.com/linnoff88-dev/arckhe-docker-do-agente/tree/main/exemplos" target="_blank" rel="noopener">repository</a>.</p>
 </div></section>
 
 <!-- ========== PERGUNTAS ========== -->
@@ -798,17 +799,17 @@
   <div class="faq">
     <details><summary>Do I need to code?</summary><p>No. You paste the prompt and your AI runs the test and explains the result. You just read and say yes or no.</p></details>
     <details><summary>Does it cost anything?</summary><p>The kit is free and open. Docker Sandboxes on your computer is free, according to Docker; only its cloud version is billed.</p></details>
-    <details><summary>Do I need Docker Sandboxes?</summary><p>No. The test runs in any box: a regular container, a virtual machine, or on your own computer, for comparison. To set up a disposable box without it, see the <a href="https://inematds.github.io/caixa-do-agente/guia/" target="_blank" rel="noopener">Caixa do agente</a> kit.</p></details>
+    <details><summary>Do I need Docker Sandboxes?</summary><p>No. The test runs in any box: a regular container, a virtual machine, or on your own computer, for comparison. To set up a disposable box without it, see the <a href="https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/" target="_blank" rel="noopener">Caixa do agente</a> kit.</p></details>
     <details><summary>It came out "open". Now what?</summary><p>Each open door comes with what to do. Your AI explains and proposes the smallest change; with your yes, it fixes it, and you run the test again until it comes out closed.</p></details>
     <details><summary>Does it work on Windows?</summary><p>Inside WSL (the Linux that runs on Windows) or inside the box itself, yes. Directly on Windows, no.</p></details>
-    <details><summary>Is this kit from Docker?</summary><p>No. It's an independent, free kit from INEMA. The facts about Docker come from the official documentation and website, read on Nov 27, 2026.</p></details>
+    <details><summary>Is this kit from Docker?</summary><p>No. It's an independent, free kit from ARCKHÉ AI. The facts about Docker come from the official documentation and website, read on Nov 27, 2026.</p></details>
   </div>
 </div></div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>What about you: is your agent working in a closed box, or in the folder with your keys?</h2>
-  <p>Run the test, share the result and see more free kits at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the web.</p>
+  <p>Run the test, share the result and see more free kits at <a href="https://linnoff88-dev.github.io/arckhe-docker-do-agente" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-docker-do-agente</a>, right on the web.</p>
   <div class="cta"><a class="btn" href="#comecar">Go to the prompt</a></div>
 </div></section>
 
@@ -816,9 +817,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>The boundary test · a kit from INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/docker-do-agente" target="_blank" rel="noopener">GitHub</a>
+    <span>The boundary test · a kit from ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-docker-do-agente" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-docker-do-agente" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

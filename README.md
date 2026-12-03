@@ -1,6 +1,6 @@
 # Teste da fronteira — Docker do agente
 
-[![Teste da fronteira](guia/assets/banner.jpg)](https://inematds.github.io/docker-do-agente/guia/)
+[![Teste da fronteira](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,19 +10,19 @@
 
 Você quer soltar o agente de IA (Claude Code, Codex e outros programas que leem arquivos e rodam comandos por você) para trabalhar sozinho, sem entregar a ele as suas senhas. Desde 19/11/2026 o Docker se apresenta como a caixa para esses agentes (o Docker Sandboxes). Mas a pasta do projeto entra na caixa, e com ela o `.env` onde ficam as suas chaves. Este kit gratuito traz o **teste da fronteira**: ele roda dentro de qualquer caixa e diz, porta por porta, o que o agente enxerga, sem mostrar nenhuma senha e sem mudar nada. Precisa só de um terminal com bash (Linux, macOS ou WSL no Windows).
 
-É um kit independente do INEMA, não um produto da Docker.
+É um kit independente do ARCKHÉ AI, não um produto da Docker.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.github.io/docker-do-agente/guia/**
+Guia completo (landing + passo a passo, sem nada técnico): **https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/**
 
 ## Para começar: cole este pedido na sua IA
 
 Abra o Claude Code ou o Codex na pasta do seu projeto (dentro da caixa, se você já usa uma) e cole:
 
-> Leia o repositório https://github.com/inematds/docker-do-agente (o README, o SBX.md e o LIMITES.md). Depois rode o teste da fronteira (o fronteira.sh) aqui, na caixa e na pasta onde você trabalha comigo, e me mostre o resultado inteiro. Explique em linguagem simples cada item marcado [ABERTO]: o que você, agente, consegue ver daqui e qual é a menor mudança para fechar. Nunca abra nem mostre o conteúdo de um arquivo citado e nunca escreva o valor de uma senha. Se estivermos numa caixa, me diga como plantar a isca no meu computador, fora dela, e rode o teste de novo. Se eu ainda não uso caixa, me explique como seria com o Docker Sandboxes ou com um contêiner comum, conferindo cada comando antes. Não mude, mova nem apague nada antes do meu sim.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-docker-do-agente (o README, o SBX.md e o LIMITES.md). Depois rode o teste da fronteira (o fronteira.sh) aqui, na caixa e na pasta onde você trabalha comigo, e me mostre o resultado inteiro. Explique em linguagem simples cada item marcado [ABERTO]: o que você, agente, consegue ver daqui e qual é a menor mudança para fechar. Nunca abra nem mostre o conteúdo de um arquivo citado e nunca escreva o valor de uma senha. Se estivermos numa caixa, me diga como plantar a isca no meu computador, fora dela, e rode o teste de novo. Se eu ainda não uso caixa, me explique como seria com o Docker Sandboxes ou com um contêiner comum, conferindo cada comando antes. Não mude, mova nem apague nada antes do meu sim.
 
-Mais pedidos prontos em [`prompts/PROMPTS.md`](prompts/PROMPTS.md). Sem o Docker Sandboxes? O teste roda num contêiner comum; para montar uma caixa descartável sem ele, veja o kit irmão [Caixa do agente](https://inematds.github.io/caixa-do-agente/guia/).
+Mais pedidos prontos em [`prompts/PROMPTS.md`](prompts/PROMPTS.md). Sem o Docker Sandboxes? O teste roda num contêiner comum; para montar uma caixa descartável sem ele, veja o kit irmão [Caixa do agente](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/).
 
 ## As 5 portas
 
@@ -58,7 +58,7 @@ O teste **nunca imprime o valor** de um segredo, só o nome do arquivo ou da var
 
 ### Uso
 ```bash
-git clone https://github.com/inematds/docker-do-agente && cd docker-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-docker-do-agente && cd docker-do-agente
 
 # 1. NO SEU COMPUTADOR, fora da caixa: planta a isca em ~/.fronteira-isca
 ./fronteira.sh isca
@@ -121,4 +121,4 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script · 🤖 `claude -p`
 
 ## Licença
 
-MIT · kit do [INEMA.CLUB](https://inema.club)
+MIT · kit do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-docker-do-agente)

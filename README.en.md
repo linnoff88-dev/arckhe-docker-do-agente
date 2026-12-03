@@ -1,6 +1,6 @@
 # The boundary test — The agent's Docker
 
-[![The boundary test](guia/assets/banner-en.jpg)](https://inematds.github.io/docker-do-agente/guia/en/)
+[![The boundary test](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,19 +10,19 @@
 
 You want to let your AI agent (Claude Code, Codex and other programs that read files and run commands for you) work on its own, without handing it your passwords. Since November 19, 2026, Docker has presented itself as the box for these agents (Docker Sandboxes). But the project folder goes into the box, and with it the `.env` file where your keys are. This free kit brings you **the boundary test**: it runs inside any box and tells you, door by door, what the agent can see, without showing any password and without changing anything. All you need is a terminal with bash (Linux, macOS or WSL on Windows).
 
-This is an independent kit by INEMA, not a Docker product.
+This is an independent kit by ARCKHÉ AI, not a Docker product.
 
 ## 📖 User guide
 
-Complete guide (landing page + step by step, nothing technical): **https://inematds.github.io/docker-do-agente/guia/en/**
+Complete guide (landing page + step by step, nothing technical): **https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/en/**
 
 ## To get started: paste this request into your AI
 
 Open Claude Code or Codex in your project folder (inside the box, if you already use one) and paste:
 
-> Read the repository https://github.com/inematds/docker-do-agente (the README, SBX.md and LIMITES.md). Then run the boundary test (fronteira.sh) here, in the box and in the folder where you work with me, and show me the whole result. Explain in plain language each item marked [ABERTO] (open): what you, the agent, can see from here and what the smallest change is to close it. Never open or show the contents of any file it mentions and never write out the value of a password. If we are in a box, tell me how to plant the bait on my computer, outside it, and run the test again. If I don't use a box yet, explain to me what it would look like with Docker Sandboxes or with a regular container, checking each command first. Don't change, move or delete anything before I say yes.
+> Read the repository https://github.com/linnoff88-dev/arckhe-docker-do-agente (the README, SBX.md and LIMITES.md). Then run the boundary test (fronteira.sh) here, in the box and in the folder where you work with me, and show me the whole result. Explain in plain language each item marked [ABERTO] (open): what you, the agent, can see from here and what the smallest change is to close it. Never open or show the contents of any file it mentions and never write out the value of a password. If we are in a box, tell me how to plant the bait on my computer, outside it, and run the test again. If I don't use a box yet, explain to me what it would look like with Docker Sandboxes or with a regular container, checking each command first. Don't change, move or delete anything before I say yes.
 
-More ready-made requests in [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (in Portuguese). No Docker Sandboxes? The test runs in a regular container; to set up a disposable box without it, see the sister kit [Caixa do agente](https://inematds.github.io/caixa-do-agente/guia/) (the agent's box).
+More ready-made requests in [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (in Portuguese). No Docker Sandboxes? The test runs in a regular container; to set up a disposable box without it, see the sister kit [Caixa do agente](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/) (the agent's box).
 
 ## The 5 doors
 
@@ -58,7 +58,7 @@ The test **never prints the value** of a secret, only the name of the file or va
 
 ### Usage
 ```bash
-git clone https://github.com/inematds/docker-do-agente && cd docker-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-docker-do-agente && cd docker-do-agente
 
 # 1. ON YOUR COMPUTER, outside the box: plants the bait in ~/.fronteira-isca
 ./fronteira.sh isca
@@ -121,4 +121,4 @@ Who does it: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`
 
 ## License
 
-MIT · a kit by [INEMA.CLUB](https://inema.club)
+MIT · a kit by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-docker-do-agente)

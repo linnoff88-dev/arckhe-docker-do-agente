@@ -6,14 +6,14 @@ Fatos do Docker só de docs.docker.com / docker.com (SBX.md tem a fonte e a data
 O `fronteira.sh` nunca imprime o valor de um segredo, só o nome: qualquer mudança mantém isso (teste `test_nunca_mostra_valor`).
 
 - Testes: `python3 testes/test_fronteira.py` (offline) e `./demo-docker.sh` (Docker real, arquivos de mentira).
-- Commits: autor `inematds <inematds@gmail.com>`. Guia em `guia/` (PT + en/ + es/).
+- Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`. Guia em `guia/` (PT + en/ + es/).
 
 ## O processo, do início ao fim
 1. 🧠 Ler a doc oficial do sbx e atualizar SBX.md (data da leitura).
 2. ⚙️ `python3 testes/test_fronteira.py` → 11+ testes OK.
 3. ⚙️ `./demo-docker.sh` → grava `exemplos/caixa-frouxa.txt` (ABERTA) e `exemplos/caixa-fechada.txt` (fechada).
 4. 🧠 Guia PT/EN/ES em `guia/` (skill projetos-landing-guia), revisor independente, push.
-5. 🧠 Portal (skill atualiza-portal) e tópico no INEMA.DEV.
+5. 🧠 Portal (skill atualiza-portal) e tópico no ARCKHÉ AI.DEV.
 
 ## Self-learning
 

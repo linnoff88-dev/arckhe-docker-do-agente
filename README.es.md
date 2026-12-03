@@ -1,6 +1,6 @@
 # La prueba de la frontera — Docker del agente
 
-[![La prueba de la frontera](guia/assets/banner-es.jpg)](https://inematds.github.io/docker-do-agente/guia/es/)
+[![La prueba de la frontera](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,19 +10,19 @@
 
 Quieres dejar que el agente de IA (Claude Code, Codex y otros programas que leen archivos y ejecutan comandos por ti) trabaje solo, sin entregarle tus contraseñas. Desde el 19 de noviembre de 2026, Docker se presenta como la caja para estos agentes (Docker Sandboxes). Pero la carpeta del proyecto entra en la caja, y con ella el `.env` donde están tus claves. Este kit gratuito trae **la prueba de la frontera**: se ejecuta dentro de cualquier caja y te dice, puerta por puerta, qué ve el agente, sin mostrar ninguna contraseña y sin cambiar nada. Solo necesita una terminal con bash (Linux, macOS o WSL en Windows).
 
-Es un kit independiente de INEMA, no un producto de Docker.
+Es un kit independiente de ARCKHÉ AI, no un producto de Docker.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso, sin nada técnico): **https://inematds.github.io/docker-do-agente/guia/es/**
+Guía completa (landing + paso a paso, sin nada técnico): **https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/es/**
 
 ## Para empezar: pega este pedido en tu IA
 
 Abre Claude Code o Codex en la carpeta de tu proyecto (dentro de la caja, si ya usas una) y pega:
 
-> Lee el repositorio https://github.com/inematds/docker-do-agente (el README, el SBX.md y el LIMITES.md). Después ejecuta la prueba de la frontera (el fronteira.sh) aquí, en la caja y en la carpeta donde trabajas conmigo, y muéstrame el resultado completo. Explica en lenguaje sencillo cada elemento marcado [ABERTO] (abierto): qué puedes ver tú, agente, desde aquí y cuál es el cambio más pequeño para cerrarlo. Nunca abras ni muestres el contenido de un archivo mencionado y nunca escribas el valor de una contraseña. Si estamos en una caja, dime cómo plantar el señuelo en mi computadora, fuera de ella, y ejecuta la prueba de nuevo. Si todavía no uso una caja, explícame cómo sería con Docker Sandboxes o con un contenedor común, verificando cada comando antes. No cambies, muevas ni borres nada antes de que yo diga que sí.
+> Lee el repositorio https://github.com/linnoff88-dev/arckhe-docker-do-agente (el README, el SBX.md y el LIMITES.md). Después ejecuta la prueba de la frontera (el fronteira.sh) aquí, en la caja y en la carpeta donde trabajas conmigo, y muéstrame el resultado completo. Explica en lenguaje sencillo cada elemento marcado [ABERTO] (abierto): qué puedes ver tú, agente, desde aquí y cuál es el cambio más pequeño para cerrarlo. Nunca abras ni muestres el contenido de un archivo mencionado y nunca escribas el valor de una contraseña. Si estamos en una caja, dime cómo plantar el señuelo en mi computadora, fuera de ella, y ejecuta la prueba de nuevo. Si todavía no uso una caja, explícame cómo sería con Docker Sandboxes o con un contenedor común, verificando cada comando antes. No cambies, muevas ni borres nada antes de que yo diga que sí.
 
-Más pedidos listos en [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (en portugués). ¿No tienes Docker Sandboxes? La prueba se ejecuta en un contenedor común; para armar una caja desechable sin él, mira el kit hermano [Caixa do agente](https://inematds.github.io/caixa-do-agente/guia/) (la caja del agente).
+Más pedidos listos en [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (en portugués). ¿No tienes Docker Sandboxes? La prueba se ejecuta en un contenedor común; para armar una caja desechable sin él, mira el kit hermano [Caixa do agente](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/) (la caja del agente).
 
 ## Las 5 puertas
 
@@ -58,7 +58,7 @@ La prueba **nunca imprime el valor** de un secreto, solo el nombre del archivo o
 
 ### Uso
 ```bash
-git clone https://github.com/inematds/docker-do-agente && cd docker-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-docker-do-agente && cd docker-do-agente
 
 # 1. EN TU COMPUTADORA, fuera de la caja: planta el señuelo en ~/.fronteira-isca
 ./fronteira.sh isca
@@ -121,4 +121,4 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script · 🤖 `claude -p`
 
 ## Licencia
 
-MIT · kit de [INEMA.CLUB](https://inema.club)
+MIT · kit de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-docker-do-agente)
