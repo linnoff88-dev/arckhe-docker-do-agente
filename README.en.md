@@ -1,6 +1,6 @@
 # The boundary test — The agent's Docker
 
-[![The boundary test](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/en/)
+[![The boundary test](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/)](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

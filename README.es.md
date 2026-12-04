@@ -1,6 +1,6 @@
 # La prueba de la frontera — Docker del agente
 
-[![La prueba de la frontera](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/es/)
+[![La prueba de la frontera](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/)](https://linnoff88-dev.github.io/arckhe-docker-do-agente/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
