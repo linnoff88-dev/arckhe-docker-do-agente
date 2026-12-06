@@ -121,4 +121,4 @@ Who does it: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`
 
 ## License
 
-MIT · a kit by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-docker-do-agente)
+MIT · a kit by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-docker-do-agente/)
